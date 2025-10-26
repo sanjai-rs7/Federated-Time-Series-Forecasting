@@ -1,0 +1,5 @@
+Model,Aggregation,Best Validation Loss
+RNN,fedagreement,0.0018024394575785103
+RNN,fedinertia,0.0018109113177909872
+RNN,clusteredfednova,0.0016662489835656152
+RNN,fedadproxdyn,0.0016551923310415193
